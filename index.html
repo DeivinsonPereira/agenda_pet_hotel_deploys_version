@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Hotel Pet | Gestão Visual de Vagas para Hotéis Pet</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FAFAFA;
+            color: #333333;
+            scroll-behavior: smooth;
+        }
+        .bg-pastel-pink { background-color: #FCE4EC; }
+        .text-pastel-pink { color: #F06292; }
+        .bg-cta-pink { background-color: #F43F5E; }
+        .bg-cta-pink:hover { background-color: #E11D48; }
+        .text-cta-pink { color: #F43F5E; }
+        .border-cta-pink { border-color: #F43F5E; }
+        .rounded-xl { border-radius: 1.5rem; }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        
+        .mockup-grid {
+            background-size: 100px 48px;
+            background-image: 
+                linear-gradient(to right, #f3f4f6 1px, transparent 1px),
+                linear-gradient(to bottom, #f3f4f6 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-pink-200 selection:text-pink-900">
+
+    <!-- Header / Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-pink-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-pastel-pink p-2 rounded-lg">
+                    <i data-lucide="calendar-days" class="text-pastel-pink"></i>
+                </div>
+                <span class="text-xl font-bold tracking-tight text-gray-800">Agenda <span class="text-cta-pink">Hotel Pet</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
+                <a href="#funcionalidades" class="hover:text-cta-pink transition">Como Funciona</a>
+                <a href="#founders" class="hover:text-cta-pink transition">Programa Founders <span class="bg-pink-100 text-pink-600 text-[10px] px-2 py-0.5 rounded-full ml-1 uppercase font-bold">-50% OFF</span></a>
+                <a href="#faq" class="hover:text-cta-pink transition">Dúvidas</a>
+                <a href="/app" class="bg-cta-pink text-white px-5 py-2.5 rounded-full shadow-lg shadow-pink-200 hover:shadow-pink-300 transition">Testar 30 Dias Grátis</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-16 pb-24 md:pt-24 md:pb-32">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8 z-10 relative">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-100 border border-pink-200 text-pink-700 text-sm font-semibold mb-2">
+                    <span class="flex w-2 h-2 rounded-full bg-pink-500 animate-pulse"></span>
+                    Versão Beta Aberta
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-gray-900">
+                    O controle de vagas do seu hotel, <span class="text-cta-pink">finalmente visual.</span>
+                </h1>
+                <p class="text-lg text-gray-600 leading-relaxed max-w-lg">
+                    Abandone planilhas confusas e cadernos rasurados. A <strong>Agenda Hotel Pet</strong> é o sistema feito sob medida para você organizar quartos, visualizar datas e gerenciar status de reservas de forma simples e intuitiva.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="/app" class="bg-cta-pink text-center text-white px-8 py-4 rounded-full font-semibold text-lg shadow-xl shadow-pink-200 hover:scale-105 transition-all">
+                        Testar Grátis por 30 Dias
+                    </a>
+                    <a href="#funcionalidades" class="flex items-center justify-center gap-2 border-2 border-gray-200 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-50 hover:border-gray-300 transition text-gray-700">
+                        Ver como funciona
+                    </a>
+                </div>
+                <p class="text-sm text-gray-500 font-medium">
+                    <i data-lucide="check-circle-2" class="inline w-4 h-4 text-green-500 mr-1"></i> Sem cartão de crédito necessário
+                </p>
+            </div>
+            
+            <!-- CSS UI Mockup -->
+            <div class="relative w-full max-w-2xl mx-auto z-10 hidden md:block">
+                <div class="absolute -top-20 -right-20 w-72 h-72 bg-pink-200 rounded-full blur-3xl opacity-40 -z-10"></div>
+                <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-orange-200 rounded-full blur-3xl opacity-40 -z-10"></div>
+                
+                <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden transform rotate-1 hover:rotate-0 transition duration-500">
+                    <!-- App Header -->
+                    <div class="border-b border-gray-100 p-4 flex justify-between items-center bg-gray-50/50">
+                        <div class="flex gap-2 items-center">
+                            <div class="bg-cta-pink text-white text-xs font-bold px-3 py-1.5 rounded-full">Fevereiro/2026</div>
+                            <div class="flex gap-1">
+                                <div class="w-6 h-6 bg-white border border-gray-200 rounded flex items-center justify-center"><i data-lucide="chevron-left" class="w-3 h-3 text-gray-500"></i></div>
+                                <div class="w-6 h-6 bg-white border border-gray-200 rounded flex items-center justify-center"><i data-lucide="chevron-right" class="w-3 h-3 text-gray-500"></i></div>
+                            </div>
+                        </div>
+                        <a href="/app" class="bg-cta-pink text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1 shadow-sm">
+                            <i data-lucide="plus" class="w-3 h-3"></i> Nova Reserva
+                        </a>
+                    </div>
+                    <!-- Legend -->
+                    <div class="flex justify-end gap-4 p-2 px-4 border-b border-gray-100 text-[10px] font-bold text-gray-500 uppercase tracking-wider">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-pink-300"></span> Outros</span>
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-orange-400"></span> Pendente</span>
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-green-500"></span> Confirmado</span>
+                    </div>
+                    <!-- Grid System -->
+                    <div class="flex">
+                        <!-- Sidebar (Dates) -->
+                        <div class="w-24 border-r border-gray-100 bg-white z-10 shadow-[2px_0_5px_rgba(0,0,0,0.02)]">
+                            <div class="h-12 border-b border-gray-100 flex items-center px-3 text-[10px] font-bold text-gray-400">DATAS</div>
+                            <div class="h-12 border-b border-gray-100 flex flex-col justify-center px-3">
+                                <span class="text-xs font-semibold text-gray-700">9 Fev.</span>
+                                <span class="text-[10px] text-gray-400">SEG.</span>
+                            </div>
+                            <div class="h-12 border-b border-gray-100 flex flex-col justify-center px-3">
+                                <span class="text-xs font-semibold text-gray-700">10 Fev.</span>
+                                <span class="text-[10px] text-gray-400">TER.</span>
+                            </div>
+                            <div class="h-12 border-b border-gray-100 flex flex-col justify-center px-3">
+                                <span class="text-xs font-semibold text-gray-700">11 Fev.</span>
+                                <span class="text-[10px] text-gray-400">QUA.</span>
+                            </div>
+                            <div class="h-12 border-b border-gray-100 flex flex-col justify-center px-3">
+                                <span class="text-xs font-semibold text-gray-700">12 Fev.</span>
+                                <span class="text-[10px] text-gray-400">QUI.</span>
+                            </div>
+                        </div>
+                        <!-- Timeline Area -->
+                        <div class="flex-1 overflow-hidden">
+                            <!-- Room Headers -->
+                            <div class="flex h-12 border-b border-gray-100">
+                                <div class="w-[100px] flex-shrink-0 border-r border-gray-100 flex items-center justify-center flex-col gap-1">
+                                    <i data-lucide="door-closed" class="w-4 h-4 text-gray-400"></i>
+                                    <span class="text-[10px] font-bold text-gray-600">Quarto 01</span>
+                                </div>
+                                <div class="w-[100px] flex-shrink-0 border-r border-gray-100 flex items-center justify-center flex-col gap-1">
+                                    <i data-lucide="door-closed" class="w-4 h-4 text-gray-400"></i>
+                                    <span class="text-[10px] font-bold text-gray-600">Quarto 02</span>
+                                </div>
+                                <div class="w-[100px] flex-shrink-0 border-r border-gray-100 flex items-center justify-center flex-col gap-1">
+                                    <i data-lucide="door-closed" class="w-4 h-4 text-gray-400"></i>
+                                    <span class="text-[10px] font-bold text-gray-600">Quarto 03</span>
+                                </div>
+                            </div>
+                            <!-- Grid Cells & Reservations -->
+                            <div class="relative h-[192px] mockup-grid bg-white w-full">
+                                <div class="absolute left-[105px] top-[50px] w-[90px] h-[40px] bg-orange-400 text-white rounded-md p-1.5 shadow-sm">
+                                    <p class="text-[11px] font-bold leading-none mb-1">Pompom</p>
+                                    <p class="text-[8px] leading-none opacity-90 truncate">Tutor: Não inf...</p>
+                                </div>
+                                <div class="absolute left-[205px] top-[98px] w-[90px] h-[40px] bg-orange-400 text-white rounded-md p-1.5 shadow-sm">
+                                    <p class="text-[11px] font-bold leading-none mb-1">Floquinho</p>
+                                    <p class="text-[8px] leading-none opacity-90 truncate">Tutor: Não inf...</p>
+                                </div>
+                                <div class="absolute left-[5px] top-[146px] w-[90px] h-[40px] bg-pink-300 text-pink-900 rounded-md p-1.5 shadow-sm">
+                                    <p class="text-[11px] font-bold leading-none mb-1">Cenoura</p>
+                                    <p class="text-[8px] leading-none opacity-80 truncate">Tutor: Pendente</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programa Founders -->
+    <section id="founders" class="py-12 px-6">
+        <div class="max-w-5xl mx-auto bg-gray-900 rounded-[2.5rem] relative overflow-hidden shadow-2xl">
+            <div class="absolute top-0 right-0 w-[40rem] h-[40rem] bg-gradient-to-br from-pink-500/20 to-orange-500/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+            
+            <div class="relative z-10 p-10 md:p-16 flex flex-col md:flex-row items-center gap-12 text-white">
+                <div class="flex-1 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-pink-300 text-sm font-semibold">
+                        <i data-lucide="rocket" class="w-4 h-4"></i> Oportunidade Única
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold">Torne-se um Hotel <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-orange-400">Founder</span>.</h2>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Estamos lançando a versão Beta da Agenda Hotel Pet. Procuramos os primeiros usuários dispostos a testar, dar feedbacks reais e nos ajudar a construir o sistema perfeito. Em troca? <strong>Um benefício para a vida toda.</strong>
+                    </p>
+                    <ul class="space-y-3 text-gray-300 mt-4">
+                        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-green-400"></i> 30 Dias de Teste 100% Gratuitos</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-green-400"></i> Suporte direto com os desenvolvedores</li>
+                        <li class="flex items-center gap-3 font-bold text-white"><i data-lucide="gift" class="w-5 h-5 text-pink-400"></i> 50% de desconto vitalício no plano básico</li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-[320px] bg-white text-gray-900 p-8 rounded-3xl shadow-xl flex flex-col items-center text-center">
+                    <p class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-2">Plano Founder</p>
+                    <div class="flex items-end justify-center gap-1 mb-4">
+                        <span class="text-gray-400 line-through text-lg">R$ 34,50</span>
+                        <span class="text-5xl font-bold text-gray-900">R$ 17<span class="text-xl">,25</span></span>
+                    </div>
+                    <p class="text-sm text-gray-500 mb-6">/mês para sempre (após 30 dias)</p>
+                    
+                    <a href="/app" class="w-full bg-gray-900 text-white py-4 rounded-xl font-bold text-lg hover:bg-gray-800 transition shadow-lg mb-3 block text-center">
+                        Quero ser Founder
+                    </a>
+                    <p class="text-xs text-gray-400">Vagas limitadas para o programa Beta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section id="funcionalidades" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">A clareza que o seu hotel precisa.</h2>
+            <p class="text-gray-500 mb-16 max-w-2xl mx-auto text-lg">Projetamos uma interface que você entende em segundos, sem precisar de treinamentos complexos.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 rounded-3xl bg-gray-50 border border-gray-100 card-hover text-left space-y-4">
+                    <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100">
+                        <i data-lucide="layout-grid" class="text-cta-pink"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Visão Geral da Agenda</h3>
+                    <p class="text-gray-600">Veja toda a ocupação da semana ou do mês em uma única tela. Chega de sobreposição de reservas e "overbooking".</p>
+                </div>
+                <div class="p-10 rounded-3xl bg-gray-50 border border-gray-100 card-hover text-left space-y-4">
+                    <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100">
+                        <i data-lucide="palette" class="text-orange-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Status por Cores</h3>
+                    <p class="text-gray-600">Bata o olho e saiba o que está acontecendo: Confirmado (Verde), Pendente (Laranja) ou Outros status personalizados.</p>
+                </div>
+                <div class="p-10 rounded-3xl bg-gray-50 border border-gray-100 card-hover text-left space-y-4">
+                    <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-sm border border-gray-100">
+                        <i data-lucide="arrow-left-right" class="text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Eixos Inversíveis</h3>
+                    <p class="text-gray-600">Prefere ver os quartos na lateral e datas no topo, ou vice-versa? Clique em "Inverter Agenda" e adapte ao seu gosto.</p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 mt-8">
+                <div class="p-8 rounded-3xl border border-gray-200 flex items-center gap-6">
+                    <div class="w-16 h-16 rounded-full bg-pink-50 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="door-open" class="text-cta-pink w-8 h-8"></i>
+                    </div>
+                    <div class="text-left">
+                        <h4 class="font-bold text-lg mb-1">Gestão de Quartos Flexível</h4>
+                        <p class="text-gray-500 text-sm">Crie, edite e organize os quartos (Quarto 01, Quarto 02, Baias, etc.) conforme a estrutura física real do seu espaço.</p>
+                    </div>
+                </div>
+                <div class="p-8 rounded-3xl border border-gray-200 flex items-center gap-6">
+                    <div class="w-16 h-16 rounded-full bg-pink-50 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="search" class="text-cta-pink w-8 h-8"></i>
+                    </div>
+                    <div class="text-left">
+                        <h4 class="font-bold text-lg mb-1">Busca Inteligente</h4>
+                        <p class="text-gray-500 text-sm">Encontre um pet ou tutor específico instantaneamente pela barra de busca central, sem precisar rolar a tela inteira.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Dúvidas Frequentes</h2>
+                <p class="text-gray-500">Tudo o que você precisa saber sobre a Agenda Hotel Pet e o Programa Beta.</p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <p class="font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <i data-lucide="help-circle" class="w-5 h-5 text-cta-pink"></i> O que significa estar em fase Beta?
+                    </p>
+                    <p class="text-gray-600 pl-7">Significa que o sistema está em sua primeira versão funcional. As ferramentas essenciais (calendário, quartos, reservas) já funcionam perfeitamente, mas estamos constantemente adicionando melhorias baseadas no feedback dos primeiros usuários.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <p class="font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <i data-lucide="help-circle" class="w-5 h-5 text-cta-pink"></i> Como funciona o desconto de Founder?
+                    </p>
+                    <p class="text-gray-600 pl-7">Ao se cadastrar agora, você garante o direito de pagar sempre 50% do valor do plano básico, para toda a vida do seu negócio. Mesmo que o sistema ganhe centenas de novas funções e o preço suba no futuro, o seu valor especial está travado.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <p class="font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <i data-lucide="help-circle" class="w-5 h-5 text-cta-pink"></i> E os 30 dias de teste grátis?
+                    </p>
+                    <p class="text-gray-600 pl-7">Você tem 30 dias inteiros para usar a plataforma sem pagar nada. Sem compromisso e sem precisar cadastrar cartão de crédito de imediato. Queremos que você sinta na prática a melhoria na sua gestão.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <p class="font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <i data-lucide="help-circle" class="w-5 h-5 text-cta-pink"></i> Funciona no celular?
+                    </p>
+                    <p class="text-gray-600 pl-7">Sim! Você pode acessar a Agenda através do navegador do seu celular ou tablet de onde estiver. O recurso de "Inverter Agenda" inclusive ajuda muito a visualizar em telas menores.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="w-16 h-16 bg-pink-100 text-cta-pink rounded-full flex items-center justify-center mx-auto mb-6">
+                <i data-lucide="calendar-heart" class="w-8 h-8"></i>
+            </div>
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 text-gray-900">Simplifique a gestão das suas vagas.</h2>
+            <p class="text-xl text-gray-500 mb-10 max-w-xl mx-auto">Não perca mais tempo brigando com cadernos. Inicie seus 30 dias grátis e reserve sua vaga como Founder hoje mesmo.</p>
+            <a href="/app" class="inline-block bg-cta-pink text-white px-12 py-5 rounded-full font-bold text-xl shadow-2xl shadow-pink-200 hover:scale-105 transition-all mb-16">
+                Quero Testar a Agenda Grátis
+            </a>
+            
+            <div class="pt-12 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="bg-pastel-pink p-1.5 rounded-md">
+                        <i data-lucide="calendar-days" class="text-cta-pink w-5 h-5"></i>
+                    </div>
+                    <span class="font-bold text-gray-800">Agenda Hotel Pet</span>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row items-center gap-4 text-sm">
+                    <a href="/terms" class="text-gray-500 hover:text-cta-pink transition flex items-center gap-1">
+                        <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Termos de Uso
+                    </a>
+                    <span class="hidden sm:inline text-gray-300">|</span>
+                    <a href="/policy" class="text-gray-500 hover:text-cta-pink transition flex items-center gap-1">
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Política de Privacidade
+                    </a>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row items-center gap-4">
+                    <p class="text-gray-400 text-sm">© 2026 Agenda Hotel Pet. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
